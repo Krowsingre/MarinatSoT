@@ -1,0 +1,149 @@
+Building for debugging...
+[0/7] /Users/runner/work/MarinatSoT/MarinatSoT/MarinCore/.build/arm64-apple-macosx/debug/MarinCorePackageTests.derived/runner.swift
+[1/7] Write sources
+[4/7] Write swift-version-7974D3F7F03D5E95.txt
+[6/14] Emitting module MarinCore
+[7/16] Compiling MarinCore SkyPalette.swift
+[8/16] Compiling MarinCore Weather.swift
+[9/16] Compiling MarinCore Progress.swift
+[10/16] Compiling MarinCore SeaClock.swift
+[11/16] Compiling MarinCore SeededRandom.swift
+[12/16] Compiling MarinCore Bottles.swift
+[13/16] Compiling MarinCore Coast.swift
+[14/16] Compiling MarinCore Poetry.swift
+[15/21] Compiling MarinCoreTests PoetryTests.swift
+[16/21] Compiling MarinCoreTests ProgressTests.swift
+[17/21] Compiling MarinCoreTests BottleTests.swift
+[18/21] Compiling MarinCoreTests CoastTests.swift
+[19/21] Emitting module MarinCoreTests
+[20/22] Compiling MarinCoreTests SeaTests.swift
+[21/24] Emitting module MarinCorePackageTests
+[22/24] Compiling MarinCorePackageTests runner.swift
+[22/24] Write Objects.LinkFileList
+[23/24] Linking MarinCorePackageTests
+Build complete! (36.03s)
+Test Suite 'All tests' started at 2026-12-24 14:17:52.243.
+Test Suite 'MarinCorePackageTests.xctest' started at 2026-12-24 14:17:52.248.
+Test Suite 'BottleTests' started at 2026-12-24 14:17:52.248.
+Test Case '-[MarinCoreTests.BottleTests testAnEmptyBottleGivesNoWords]' started.
+Test Case '-[MarinCoreTests.BottleTests testAnEmptyBottleGivesNoWords]' passed (0.004 seconds).
+Test Case '-[MarinCoreTests.BottleTests testAVoyageCanBeSavedAndLoaded]' started.
+Test Case '-[MarinCoreTests.BottleTests testAVoyageCanBeSavedAndLoaded]' passed (0.001 seconds).
+Test Case '-[MarinCoreTests.BottleTests testBottlesComeInOrderAndEveryOneCanBeFound]' started.
+Test Case '-[MarinCoreTests.BottleTests testBottlesComeInOrderAndEveryOneCanBeFound]' passed (0.001 seconds).
+Test Case '-[MarinCoreTests.BottleTests testEmptyBottlesAreAReasonableShare]' started.
+Test Case '-[MarinCoreTests.BottleTests testEmptyBottlesAreAReasonableShare]' passed (0.026 seconds).
+Test Case '-[MarinCoreTests.BottleTests testKeepingABottleAddsItsWordsOnce]' started.
+Test Case '-[MarinCoreTests.BottleTests testKeepingABottleAddsItsWordsOnce]' passed (0.000 seconds).
+Test Case '-[MarinCoreTests.BottleTests testOnceEverythingIsFoundBottlesAreEmpty]' started.
+Test Case '-[MarinCoreTests.BottleTests testOnceEverythingIsFoundBottlesAreEmpty]' passed (0.000 seconds).
+Test Case '-[MarinCoreTests.BottleTests testTheFirstBottleIsNeverEmpty]' started.
+Test Case '-[MarinCoreTests.BottleTests testTheFirstBottleIsNeverEmpty]' passed (0.002 seconds).
+Test Case '-[MarinCoreTests.BottleTests testTheWaitForABiteIsShort]' started.
+Test Case '-[MarinCoreTests.BottleTests testTheWaitForABiteIsShort]' passed (0.001 seconds).
+Test Suite 'BottleTests' passed at 2026-12-24 14:17:52.287.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.036 (0.039) seconds
+Test Suite 'CoastTests' started at 2026-12-24 14:17:52.288.
+Test Case '-[MarinCoreTests.CoastTests testDifferentSeedsGiveDifferentSeas]' started.
+Test Case '-[MarinCoreTests.CoastTests testDifferentSeedsGiveDifferentSeas]' passed (0.001 seconds).
+Test Case '-[MarinCoreTests.CoastTests testFeaturesSitInsideTheirStretch]' started.
+Test Case '-[MarinCoreTests.CoastTests testFeaturesSitInsideTheirStretch]' passed (0.001 seconds).
+Test Case '-[MarinCoreTests.CoastTests testHomeWatersHaveAnArchAndAVillage]' started.
+Test Case '-[MarinCoreTests.CoastTests testHomeWatersHaveAnArchAndAVillage]' passed (0.000 seconds).
+Test Case '-[MarinCoreTests.CoastTests testMountainsAreAlwaysPresent]' started.
+Test Case '-[MarinCoreTests.CoastTests testMountainsAreAlwaysPresent]' passed (0.000 seconds).
+Test Case '-[MarinCoreTests.CoastTests testSameStretchAlwaysLooksTheSame]' started.
+Test Case '-[MarinCoreTests.CoastTests testSameStretchAlwaysLooksTheSame]' passed (0.001 seconds).
+Test Case '-[MarinCoreTests.CoastTests testTheCoastVariesAsYouSail]' started.
+Test Case '-[MarinCoreTests.CoastTests testTheCoastVariesAsYouSail]' passed (0.004 seconds).
+Test Suite 'CoastTests' passed at 2026-12-24 14:17:52.295.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.007 (0.008) seconds
+Test Suite 'MagicTests' started at 2026-12-24 14:17:52.296.
+Test Case '-[MarinCoreTests.MagicTests testAnOlderSaveWithoutPoemsStillLoads]' started.
+Test Case '-[MarinCoreTests.MagicTests testAnOlderSaveWithoutPoemsStillLoads]' passed (0.001 seconds).
+Test Case '-[MarinCoreTests.MagicTests testAnOrdinarySeaHasNoMagic]' started.
+Test Case '-[MarinCoreTests.MagicTests testAnOrdinarySeaHasNoMagic]' passed (0.000 seconds).
+Test Case '-[MarinCoreTests.MagicTests testMagicGrowsAsPoemsAccumulate]' started.
+Test Case '-[MarinCoreTests.MagicTests testMagicGrowsAsPoemsAccumulate]' passed (0.001 seconds).
+Test Case '-[MarinCoreTests.MagicTests testMagicNeverPassesFull]' started.
+Test Case '-[MarinCoreTests.MagicTests testMagicNeverPassesFull]' passed (0.003 seconds).
+Test Case '-[MarinCoreTests.MagicTests testNoSinglePoemIsEnough]' started.
+Test Case '-[MarinCoreTests.MagicTests testNoSinglePoemIsEnough]' passed (0.000 seconds).
+Test Case '-[MarinCoreTests.MagicTests testRepeatingTheSamePoemAddsNothing]' started.
+Test Case '-[MarinCoreTests.MagicTests testRepeatingTheSamePoemAddsNothing]' passed (0.002 seconds).
+Test Case '-[MarinCoreTests.MagicTests testTheMagicTakesItsCharacterFromTheVoyagersOwnWords]' started.
+Test Case '-[MarinCoreTests.MagicTests testTheMagicTakesItsCharacterFromTheVoyagersOwnWords]' passed (0.000 seconds).
+Test Suite 'MagicTests' passed at 2026-12-24 14:17:52.309.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.007 (0.013) seconds
+Test Suite 'PoetryTests' started at 2026-12-24 14:17:52.309.
+Test Case '-[MarinCoreTests.PoetryTests testAnUnsoundPoemIsNotKept]' started.
+Test Case '-[MarinCoreTests.PoetryTests testAnUnsoundPoemIsNotKept]' passed (0.000 seconds).
+Test Case '-[MarinCoreTests.PoetryTests testASoundLineCanBeKept]' started.
+Test Case '-[MarinCoreTests.PoetryTests testASoundLineCanBeKept]' passed (0.000 seconds).
+Test Case '-[MarinCoreTests.PoetryTests testComposingStartsAtASingleLine]' started.
+Test Case '-[MarinCoreTests.PoetryTests testComposingStartsAtASingleLine]' passed (0.000 seconds).
+Test Case '-[MarinCoreTests.PoetryTests testLongerFormsOpenWithWordsAndPractice]' started.
+Test Case '-[MarinCoreTests.PoetryTests testLongerFormsOpenWithWordsAndPractice]' passed (0.001 seconds).
+Test Case '-[MarinCoreTests.PoetryTests testProblemsAreCaught]' started.
+Test Case '-[MarinCoreTests.PoetryTests testProblemsAreCaught]' passed (0.000 seconds).
+Test Case '-[MarinCoreTests.PoetryTests testSmallWordsDoNotClashWithPlaceholderVocabulary]' started.
+Test Case '-[MarinCoreTests.PoetryTests testSmallWordsDoNotClashWithPlaceholderVocabulary]' passed (0.000 seconds).
+Test Suite 'PoetryTests' passed at 2026-12-24 14:17:52.311.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+Test Suite 'ProgressTests' started at 2026-12-24 14:17:52.311.
+Test Case '-[MarinCoreTests.ProgressTests testANewMarinGameAfterBeatingTheGameShowsLoad]' started.
+Test Case '-[MarinCoreTests.ProgressTests testANewMarinGameAfterBeatingTheGameShowsLoad]' passed (0.000 seconds).
+Test Case '-[MarinCoreTests.ProgressTests testBeatingTheGameAloneDoesNotShowLoad]' started.
+Test Case '-[MarinCoreTests.ProgressTests testBeatingTheGameAloneDoesNotShowLoad]' passed (0.000 seconds).
+Test Case '-[MarinCoreTests.ProgressTests testLoadIsHiddenAtFirst]' started.
+Test Case '-[MarinCoreTests.ProgressTests testLoadIsHiddenAtFirst]' passed (0.000 seconds).
+Test Case '-[MarinCoreTests.ProgressTests testStartingOverBeforeBeatingTheGameDoesNotShowLoad]' started.
+Test Case '-[MarinCoreTests.ProgressTests testStartingOverBeforeBeatingTheGameDoesNotShowLoad]' passed (0.001 seconds).
+Test Suite 'ProgressTests' passed at 2026-12-24 14:17:52.314.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'SeaClockTests' started at 2026-12-24 14:17:52.314.
+Test Case '-[MarinCoreTests.SeaClockTests testDaylightStaysInRangeAndPeaksAtNoon]' started.
+Test Case '-[MarinCoreTests.SeaClockTests testDaylightStaysInRangeAndPeaksAtNoon]' passed (0.001 seconds).
+Test Case '-[MarinCoreTests.SeaClockTests testHourForDate]' started.
+Test Case '-[MarinCoreTests.SeaClockTests testHourForDate]' passed (0.000 seconds).
+Test Case '-[MarinCoreTests.SeaClockTests testHoursWrapAround]' started.
+Test Case '-[MarinCoreTests.SeaClockTests testHoursWrapAround]' passed (0.000 seconds).
+Test Case '-[MarinCoreTests.SeaClockTests testPhasesThroughTheDay]' started.
+Test Case '-[MarinCoreTests.SeaClockTests testPhasesThroughTheDay]' passed (0.000 seconds).
+Test Suite 'SeaClockTests' passed at 2026-12-24 14:17:52.317.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+Test Suite 'SeededRandomTests' started at 2026-12-24 14:17:52.317.
+Test Case '-[MarinCoreTests.SeededRandomTests testSameSeedGivesSameSequence]' started.
+Test Case '-[MarinCoreTests.SeededRandomTests testSameSeedGivesSameSequence]' passed (0.000 seconds).
+Test Case '-[MarinCoreTests.SeededRandomTests testValuesStayInRange]' started.
+Test Case '-[MarinCoreTests.SeededRandomTests testValuesStayInRange]' passed (0.001 seconds).
+Test Suite 'SeededRandomTests' passed at 2026-12-24 14:17:52.318.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'SkyTests' started at 2026-12-24 14:17:52.318.
+Test Case '-[MarinCoreTests.SkyTests testNoonIsBrighterThanMidnightAndStarsComeOutAtNight]' started.
+Test Case '-[MarinCoreTests.SkyTests testNoonIsBrighterThanMidnightAndStarsComeOutAtNight]' passed (0.000 seconds).
+Test Case '-[MarinCoreTests.SkyTests testSkyIsContinuousAcrossMidnight]' started.
+Test Case '-[MarinCoreTests.SkyTests testSkyIsContinuousAcrossMidnight]' passed (0.000 seconds).
+Test Case '-[MarinCoreTests.SkyTests testSkyNeverJumps]' started.
+Test Case '-[MarinCoreTests.SkyTests testSkyNeverJumps]' passed (0.001 seconds).
+Test Case '-[MarinCoreTests.SkyTests testStormDullsTheSkyAndHidesStars]' started.
+Test Case '-[MarinCoreTests.SkyTests testStormDullsTheSkyAndHidesStars]' passed (0.000 seconds).
+Test Suite 'SkyTests' passed at 2026-12-24 14:17:52.320.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+Test Suite 'WeatherTests' started at 2026-12-24 14:17:52.320.
+Test Case '-[MarinCoreTests.WeatherTests testSameDayAlwaysHasSameWeather]' started.
+Test Case '-[MarinCoreTests.WeatherTests testSameDayAlwaysHasSameWeather]' passed (0.000 seconds).
+Test Case '-[MarinCoreTests.WeatherTests testStormIsTheRoughestWeather]' started.
+Test Case '-[MarinCoreTests.WeatherTests testStormIsTheRoughestWeather]' passed (0.000 seconds).
+Test Case '-[MarinCoreTests.WeatherTests testStormsAreOccasional]' started.
+Test Case '-[MarinCoreTests.WeatherTests testStormsAreOccasional]' passed (0.001 seconds).
+Test Suite 'WeatherTests' passed at 2026-12-24 14:17:52.322.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'MarinCorePackageTests.xctest' passed at 2026-12-24 14:17:52.322.
+	 Executed 44 tests, with 0 failures (0 unexpected) in 0.059 (0.073) seconds
+Test Suite 'All tests' passed at 2026-12-24 14:17:52.322.
+	 Executed 44 tests, with 0 failures (0 unexpected) in 0.059 (0.079) seconds
+◇ Test run started.
+↳ Testing Library Version: 1902
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
