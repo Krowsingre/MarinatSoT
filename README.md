@@ -21,6 +21,11 @@ A peaceful fishing and poetry game for iPhone.
 | `scripts/screenshots.sh` | Runs the app in a simulator and photographs it. |
 | `.github/workflows/build.yml` | Builds, tests and photographs the app on every push. |
 
+## Artwork
+
+Painted artwork is kept in a private repository and fetched when the app is built. Without it the
+app still builds, with placeholders. The App icon here is a placeholder drawn in code.
+
 ## Building
 
 Every push to `main` is built on GitHub's Mac machines. The run tests the game logic, builds the

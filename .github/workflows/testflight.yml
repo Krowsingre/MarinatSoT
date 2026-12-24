@@ -3,12 +3,13 @@ name: TestFlight
 # Builds a signed copy of the app and uploads it to TestFlight.
 #
 # Runs when a tag starting with "testflight-" is pushed, or when started by hand from the
-# Actions tab. It needs four repository secrets (Settings > Secrets and variables > Actions):
+# Actions tab. It needs five repository secrets (Settings > Secrets and variables > Actions):
 #
 #   APPLE_TEAM_ID        The 10-character Team ID from developer.apple.com > Membership.
 #   APP_STORE_CONNECT_API_KEY_ID          The Key ID of an App Store Connect API key.
 #   APP_STORE_CONNECT_ISSUER_ID       The Issuer ID shown above the list of API keys.
 #   APP_STORE_CONNECT_API_KEY     The whole contents of the downloaded AuthKey_XXXXXXXXXX.p8 file.
+#   ASSETS_TOKEN         Read-only access to the private Krowsingre/MarinatSoT-assets repository.
 
 on:
   push:
@@ -47,6 +48,20 @@ jobs:
             echo "Missing repository secrets:$missing" | tee out/testflight.log
             exit 1
           fi
+
+      # Painted artwork lives in a private repository. ASSETS_TOKEN is a read-only key to it.
+      - name: Fetch the private artwork
+        uses: actions/checkout@v4
+        with:
+          repository: Krowsingre/MarinatSoT-assets
+          token: ${{ secrets.ASSETS_TOKEN }}
+          path: private-assets
+          persist-credentials: false
+
+      - name: Put the artwork in place
+        run: |
+          cp -R private-assets/*.imageset App/Assets.xcassets/
+          echo "Private artwork fetched" | tee -a out/testflight.log
 
       - name: Generate the Xcode project
         run: |

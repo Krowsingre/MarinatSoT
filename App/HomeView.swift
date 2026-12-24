@@ -51,15 +51,26 @@ struct HomeView: View {
     var body: some View {
         ZStack {
             // The painting fills the screen. Its top edge is kept, so the title is never cut off.
-            GeometryReader { proxy in
-                Image("HomeBackground")
-                    .resizable()
-                    .scaledToFill()
-                    .frame(width: proxy.size.width, height: proxy.size.height, alignment: .top)
-                    .clipped()
+            // The painting is private, so a build without it shows the title over the living sea.
+            if let painting = UIImage(named: "HomeBackground") {
+                GeometryReader { proxy in
+                    Image(uiImage: painting)
+                        .resizable()
+                        .scaledToFill()
+                        .frame(width: proxy.size.width, height: proxy.size.height, alignment: .top)
+                        .clipped()
+                }
+                .ignoresSafeArea()
+                .accessibilityLabel("Marin and the Sea of Tales")
+            } else {
+                Text("Marin and the Sea of Tales")
+                    .font(.system(size: 38, weight: .semibold, design: .serif))
+                    .italic()
+                    .foregroundStyle(Paper.cream)
+                    .shadow(color: .black.opacity(0.7), radius: 5)
+                    .frame(maxHeight: .infinity, alignment: .top)
+                    .padding(.top, 34)
             }
-            .ignoresSafeArea()
-            .accessibilityLabel("Marin and the Sea of Tales")
 
             VStack(spacing: 0) {
                 Spacer()

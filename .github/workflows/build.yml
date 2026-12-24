@@ -20,6 +20,27 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Painted artwork lives in a private repository. ASSETS_TOKEN is a read-only key to it.
+      - name: Fetch the private artwork
+        id: artwork
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          repository: Krowsingre/MarinatSoT-assets
+          token: ${{ secrets.ASSETS_TOKEN }}
+          path: private-assets
+          persist-credentials: false
+
+      - name: Put the artwork in place
+        run: |
+          mkdir -p out
+          if [ "${{ steps.artwork.outcome }}" = "success" ]; then
+            cp -R private-assets/*.imageset App/Assets.xcassets/
+            echo "Private artwork fetched" | tee out/artwork.log
+          else
+            echo "Private artwork NOT available; building with placeholders" | tee out/artwork.log
+          fi
+
       - name: Show tools
         run: |
           xcodebuild -version
@@ -49,6 +70,15 @@ jobs:
             CODE_SIGNING_ALLOWED=NO \
             build 2>&1 | tee build-full.log | grep -E "error:|warning:|BUILD (SUCCEEDED|FAILED)|\*\* " | tee out/build.log
 
+      - name: Check which artwork is in the app
+        run: |
+          if xcrun assetutil --info build/Build/Products/Debug-iphonesimulator/Marin.app/Assets.car | grep -q '"HomeBackground"'; then
+            echo "HomeBackground is in the app" | tee -a out/artwork.log
+          else
+            echo "HomeBackground is NOT in the app" | tee -a out/artwork.log
+          fi
+
+      # The results are public, so nothing showing private artwork may be photographed.
       - name: Take screenshots
         run: bash scripts/screenshots.sh 2>&1 | tee out/screenshots.log
 

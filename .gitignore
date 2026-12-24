@@ -2,6 +2,10 @@
 *.xcodeproj
 *.xcworkspace
 
+# Painted artwork is private and lives in Krowsingre/MarinatSoT-assets
+private-assets/
+App/Assets.xcassets/*.imageset/
+
 # Build output
 build/
 out/
