@@ -22,6 +22,8 @@ final class SeaController: ObservableObject {
     @Published var caught: Caught?
     /// The words, bottles and poems gathered so far.
     @Published private(set) var voyage: Voyage
+    /// What the player has done across every game. A new game does not clear it.
+    @Published private(set) var progress: MarinCore.Progress
     /// True when the app should open on the composing page, for testing.
     let opensComposing: Bool
     private let magicOverride: Double?
@@ -29,10 +31,12 @@ final class SeaController: ObservableObject {
     let scene: SeaScene
     private var random = SeededRandom(seed: UInt64.random(in: 0 ... UInt64.max))
     private static let saveKey = "voyage.v1"
+    private static let progressKey = "progress.v1"
 
     init() {
         let settings = SeaSettings.fromLaunchArguments()
         voyage = SeaController.load()
+        progress = SeaController.loadProgress()
         opensComposing = settings.demoCompose
         magicOverride = settings.magicOverride
         scene = SeaScene(settings: settings)
@@ -81,6 +85,7 @@ final class SeaController: ObservableObject {
 
     /// Clears everything gathered and begins again.
     func startNewVoyage() {
+        progress.beginNewMarinGame()
         voyage = Voyage()
         save()
         shareMagic()
@@ -153,6 +158,17 @@ final class SeaController: ObservableObject {
         if let data = try? JSONEncoder().encode(voyage) {
             UserDefaults.standard.set(data, forKey: SeaController.saveKey)
         }
+        if let data = try? JSONEncoder().encode(progress) {
+            UserDefaults.standard.set(data, forKey: SeaController.progressKey)
+        }
+    }
+
+    private static func loadProgress() -> MarinCore.Progress {
+        guard let data = UserDefaults.standard.data(forKey: progressKey),
+              let saved = try? JSONDecoder().decode(MarinCore.Progress.self, from: data) else {
+            return MarinCore.Progress()
+        }
+        return saved
     }
 
     private static func load() -> Voyage {

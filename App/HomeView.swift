@@ -34,8 +34,9 @@ private enum HomeSheet: String, Identifiable {
 
 /// The home screen: the creator's painted title scene, with the main menu over the water.
 ///
-/// Only the buttons that are needed are shown. Continue and Load appear once there is a voyage
-/// to return to. There is no Quit button: an iPhone app does not close itself.
+/// Only the buttons that are needed are shown. Continue appears once there is a voyage to
+/// return to. Load appears once the player has beaten the game and begun a second game with
+/// Marin. There is no Quit button: an iPhone app does not close itself.
 ///
 /// The painting is a still picture for now. The buttons are drawn in code until separate
 /// painted button artwork is available.
@@ -95,7 +96,7 @@ struct HomeView: View {
                     controller.startNewVoyage()
                 }
             }
-            if controller.hasVoyage {
+            if controller.progress.showsLoad {
                 menuButton("Load") { sheet = .load }
             }
             menuButton("Settings") { sheet = .settings }
